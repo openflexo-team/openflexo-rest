@@ -148,7 +148,6 @@ public class TestGithubAPI extends OpenflexoProjectAtRunTimeTestCase {
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType
 				.makeNewAction(project.getVirtualModelInstanceRepository().getRootFolder(), null, editor);
 		action.setNewVirtualModelInstanceName("TestGithubAPI");
-		action.setNewVirtualModelInstanceTitle("TestGithubAPI");
 		action.setVirtualModel(virtualModel);
 
 		CreationScheme creationScheme = virtualModel.getCreationSchemes().get(0);
